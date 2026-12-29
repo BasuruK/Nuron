@@ -20,13 +20,6 @@ Single-context: `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/do
 Style and judgment calls — simplicity-first, comment/type rules, testing philosophy, the
 `nuron-web` UI stack. See `docs/agents/coding-standards.md`.
 
-<!-- lean-ctx -->
-## lean-ctx
-
-Prefer lean-ctx MCP tools over native equivalents for token savings.
-Full rules: @LEAN-CTX.md
-<!-- /lean-ctx -->
-
 ## Learned User Preferences
 
 - Reject tautological tests (assertions that only restate mocks/fixtures or still pass if the production guarantee is removed); regressions must fail under a concrete production mutation.
